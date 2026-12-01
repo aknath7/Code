@@ -60,7 +60,7 @@ h1 em { color: var(--blue); font-style: normal; }
 .text-link { display: inline-flex; align-items: center; gap: 7px; margin-top: 18px; color: var(--blue); font-size: .9rem; font-weight: 750; text-decoration: none; }
 .text-link:hover { text-decoration: underline; text-underline-offset: 4px; }
 .trust-band { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; overflow: hidden; margin: 4px 0 72px; border: 1px solid var(--line); border-radius: 15px; background: var(--line); }
-.trust-item { padding: 21px 24px; background: #fff; }
+.trust-item { padding: 21px 24px; background: #fff; text-align: center; }
 .trust-item strong { display: block; margin-bottom: 4px; color: var(--blue-dark); font-size: 1.05rem; }
 .trust-item span { color: var(--muted); font-size: .84rem; }
 .page-hero { padding: 62px 0 38px; }
